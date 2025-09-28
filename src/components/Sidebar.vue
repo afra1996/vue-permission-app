@@ -2,7 +2,9 @@
   <aside class="sidebar" :class="{ 'sidebar--mobile': isMobile }">
     <div class="sidebar-header">
       <h2 class="sidebar-title">权限管理</h2>
+      <!-- 移动端侧边栏开关 -->
       <button v-if="isMobile" class="sidebar-toggle" @click="toggleSidebar">
+        <!-- 移动端汉堡菜单 -->
         <span></span>
         <span></span>
         <span></span>
